@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobs Page</title>
+  <link rel="stylesheet" href="./styles/jobs.css"/>
+</head>
+<body>
+  <!-- Header Section -->
+   <form onsubmit="handleSubmit(event)" class="search-form" id="search-form">
+      <header class="header"->
+      <h1>Find Your Dream Job</h1>
+      
+        <input type="text"  name="query" placeholder="Search for jobs, companies..." id="job-searchbar">
+        <button type="submit">Search</button>
+      
+      </header>
+
+      <!-- Filter & Sort Section -->
+      <section class="filters">
+        <div  class="filter-group">
+          <label for="job-type">Job Type:</label>
+          <select name="jobType" id="jobType">
+            <option value="">All</option>
+            <option value="full-time">Full-Time</option>
+            <option value="part-time">Part-Time</option>
+            <option value="internship">Internship</option>
+            <option value="contract">Contract</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="location">Location:</label>
+          <!-- <input type="text" id="location" placeholder="Enter city or country"> -->
+          <input name="location" type="text" id="location" value="us" placeholder="Enter a country">
+        </div>
+
+        <div class="filter-group">
+          <label for="industry">Industry:</label>
+          <select name="industry" id="industry">
+            <option value="">All</option>
+            <option value="tech">Tech</option>
+            <option value="healthcare">Healthcare</option>
+            <option value="finance">Finance</option>
+            <option value="education">Education</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sort">Sort By:</label>
+          <select name="sortBy" id="sortBy">
+            <option value="date-new">Date: Newest</option>
+            <option value="date-old">Date: Oldest</option>
+            <option value="title">Job Title</option>
+            <option value="company">Company</option>
+            <option value="location">Location</option>
+          </select>
+        </div>
+      </section>
+
+  </form>
+
+  <!-- load more jobs -->
+  <button onclick="loadMoreJobs()">Load More Jobs</button>
+
+
+  <!-- Jobs Container -->
+  <main class="jobs-container" id="jobsContainer">
+    <!-- Cotents will appear dynamically-->
+  </main>
+
+  <script src="./scripts/job-page.js"></script>
+
+
+  <!-- <script src="./scripts/mock-jobs.js"></script> -->
+  <!-- <script src="./scripts/mock-fetch.js"></script> -->
+  
+    
+</body>
+</html>
