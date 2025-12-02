@@ -1,0 +1,642 @@
+[
+    {
+        "id": 1,
+        "title": "Frontend Developer",
+        "type": "Full Time",
+        "category": "Tech",
+        "degree": "Masters",
+        "offeredSalary": [
+            400000,
+            600000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "ThadDev Studio seeks a creative Frontend Developer passionate about building responsive web experiences and improving interface performance across multiple devices.",
+        "responsibilities": [
+            "Build and maintain React-based user interfaces.",
+            "Collaborate with designers to improve UI/UX.",
+            "Ensure responsiveness and browser compatibility.",
+            "Integrate REST APIs and backend services.",
+            "Write clean, reusable code and documentation.",
+            "Participate in sprint planning and code reviews."
+        ],
+        "skills": [
+            "React.js",
+            "Tailwind CSS",
+            "JavaScript",
+            "REST APIs",
+            "Git",
+            "Figma"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-12T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 2,
+        "title": "Financial Analyst",
+        "type": "Part Time",
+        "category": "Finance",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            350000,
+            500000
+        ],
+        "location": "Abuja, Nigeria",
+        "description": "FinSmart Nigeria is hiring a Financial Analyst to support forecasting, budgeting, and performance analysis for its investment operations.",
+        "responsibilities": [
+            "Analyze market trends and company financials.",
+            "Assist in developing financial models.",
+            "Prepare reports for stakeholders.",
+            "Collaborate with auditors and regulators.",
+            "Identify investment opportunities.",
+            "Ensure data accuracy and compliance."
+        ],
+        "skills": [
+            "Excel",
+            "Accounting",
+            "Power BI",
+            "Critical Thinking",
+            "Communication",
+            "Data Analysis"
+        ],
+        "experience": "Expert",
+        "datePosted": "2025-10-11T08:30:00Z",
+        "company": "FinSmart Nigeria"
+    },
+    {
+        "id": 3,
+        "title": "Network Engineer",
+        "type": "Full Time",
+        "category": "Telecommunications",
+        "degree": "Masters",
+        "offeredSalary": [
+            500000,
+            750000
+        ],
+        "location": "Port Harcourt, Nigeria",
+        "description": "SkyCom Networks seeks a Network Engineer to manage and optimize network performance, ensuring uptime across multiple telecom clients.",
+        "responsibilities": [
+            "Install and configure network devices.",
+            "Troubleshoot network performance issues.",
+            "Monitor system health using analytics tools.",
+            "Implement network security protocols.",
+            "Assist in infrastructure scaling.",
+            "Document network topologies."
+        ],
+        "skills": [
+            "Cisco",
+            "Linux",
+            "Routing",
+            "Switching",
+            "Security",
+            "Cloud Networking"
+        ],
+        "experience": "Expert",
+        "datePosted": "2025-10-10T12:00:00Z",
+        "company": "SkyCom Networks"
+    },
+    {
+        "id": 4,
+        "title": "Data Entry Assistant",
+        "type": "Freelance",
+        "category": "Commerce",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            120000,
+            200000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "We are seeking a meticulous Data Entry Assistant to help update and maintain eCommerce product information in our content database.",
+        "responsibilities": [
+            "Input product details accurately.",
+            "Check for duplicate records.",
+            "Assist with category organization.",
+            "Review pricing for accuracy.",
+            "Communicate with the admin team.",
+            "Generate weekly content reports."
+        ],
+        "skills": [
+            "Microsoft Excel",
+            "Attention to Detail",
+            "Typing",
+            "Time Management",
+            "Data Management",
+            "Teamwork"
+        ],
+        "experience": "Fresher",
+        "datePosted": "2025-10-13T09:00:00Z",
+        "company": "TradeSmart Ltd"
+    },
+    {
+        "id": 5,
+        "title": "Software Engineer",
+        "type": "Full Time",
+        "category": "Tech",
+        "degree": "Masters",
+        "offeredSalary": [
+            500000,
+            800000
+        ],
+        "location": "Enugu, Nigeria",
+        "description": "Join ThadDev Studio as a Software Engineer to build high-performance applications and contribute to scalable software systems.",
+        "responsibilities": [
+            "Develop clean and scalable codebases.",
+            "Collaborate with cross-functional teams.",
+            "Optimize backend logic and APIs.",
+            "Perform unit testing and debugging.",
+            "Deploy and monitor production apps.",
+            "Mentor junior developers."
+        ],
+        "skills": [
+            "Node.js",
+            "React.js",
+            "Docker",
+            "PostgreSQL",
+            "CI/CD",
+            "Agile"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-12T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 6,
+        "title": "Teacher",
+        "type": "Part Time",
+        "category": "Education",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            150000,
+            250000
+        ],
+        "location": "Ibadan, Nigeria",
+        "description": "BrightStar Academy seeks an enthusiastic Teacher to instruct and motivate students in academic excellence.",
+        "responsibilities": [
+            "Prepare lesson plans.",
+            "Deliver lectures effectively.",
+            "Evaluate and grade students.",
+            "Maintain discipline in classrooms.",
+            "Organize school activities.",
+            "Communicate with parents."
+        ],
+        "skills": [
+            "Teaching",
+            "Classroom Management",
+            "Lesson Planning",
+            "Creativity",
+            "Assessment",
+            "Empathy"
+        ],
+        "experience": "Fresher",
+        "datePosted": "2025-10-10T12:00:00Z",
+        "company": "BrightStar Academy"
+    },
+    {
+        "id": 7,
+        "title": "UX Designer",
+        "type": "Freelance",
+        "category": "Tech",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            300000,
+            500000
+        ],
+        "location": "Abuja, Nigeria",
+        "description": "We are looking for a talented UX Designer to craft visually appealing and user-centered designs for our digital products.",
+        "responsibilities": [
+            "Create wireframes and prototypes.",
+            "Collaborate with developers.",
+            "Conduct user research.",
+            "Refine design systems.",
+            "Improve accessibility.",
+            "Deliver brand-consistent visuals."
+        ],
+        "skills": [
+            "Figma",
+            "Adobe XD",
+            "Wireframing",
+            "Design Systems",
+            "Collaboration",
+            "UI/UX Principles"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-13T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 8,
+        "title": "Customer Service Officer",
+        "type": "Seasonal",
+        "category": "Commerce",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            200000,
+            300000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "TradeSmart Nigeria is seeking a dedicated Customer Service Officer to manage client inquiries and support operations during peak periods.",
+        "responsibilities": [
+            "Handle incoming calls.",
+            "Resolve client complaints.",
+            "Maintain satisfaction metrics.",
+            "Collaborate with other teams.",
+            "Provide timely solutions.",
+            "Document support activities."
+        ],
+        "skills": [
+            "Communication",
+            "Empathy",
+            "CRM Tools",
+            "Patience",
+            "Teamwork",
+            "Problem Solving"
+        ],
+        "experience": "Fresher",
+        "datePosted": "2025-10-11T08:30:00Z",
+        "company": "TradeSmart Nigeria"
+    },
+    {
+        "id": 9,
+        "title": "Mobile App Developer",
+        "type": "Fixed Price",
+        "category": "Tech",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            450000,
+            650000
+        ],
+        "location": "Kano, Nigeria",
+        "description": "BuildNext Technologies needs a Mobile Developer to develop high-performing Android and iOS apps using Flutter.",
+        "responsibilities": [
+            "Develop mobile applications with Flutter.",
+            "Integrate APIs and backend services.",
+            "Test and debug app builds.",
+            "Collaborate with UI/UX teams.",
+            "Deploy to Play Store and App Store.",
+            "Maintain performance optimization."
+        ],
+        "skills": [
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "REST APIs",
+            "Git",
+            "UI/UX Collaboration"
+        ],
+        "experience": "Expert",
+        "datePosted": "2025-10-14T09:00:00Z",
+        "company": "BuildNext Technologies"
+    },
+    {
+        "id": 10,
+        "title": "HR Manager",
+        "type": "Full Time",
+        "category": "Commerce",
+        "degree": "Masters",
+        "offeredSalary": [
+            600000,
+            900000
+        ],
+        "location": "Enugu, Nigeria",
+        "description": "ThadDev Studio is recruiting an HR Manager to oversee employee relations, performance, and recruitment across departments.",
+        "responsibilities": [
+            "Develop and manage HR policies.",
+            "Lead talent acquisition campaigns.",
+            "Conduct performance evaluations.",
+            "Organize training programs.",
+            "Handle employee relations.",
+            "Maintain HR systems."
+        ],
+        "skills": [
+            "Leadership",
+            "Recruitment",
+            "Communication",
+            "HR Management",
+            "Conflict Resolution",
+            "Planning"
+        ],
+        "experience": "Expert",
+        "datePosted": "2025-10-12T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 11,
+        "title": "Backend Developer",
+        "type": "Freelance",
+        "category": "Tech",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            350000,
+            550000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "We are hiring a Backend Developer to design and manage server-side architecture and APIs for client projects.",
+        "responsibilities": [
+            "Develop REST APIs.",
+            "Manage data persistence.",
+            "Ensure server-side security.",
+            "Collaborate with frontend teams.",
+            "Debug application issues.",
+            "Deploy using CI/CD pipelines."
+        ],
+        "skills": [
+            "Node.js",
+            "MongoDB",
+            "Express",
+            "PostgreSQL",
+            "AWS",
+            "Docker"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-13T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 12,
+        "title": "Academic Counselor",
+        "type": "Part Time",
+        "category": "Education",
+        "degree": "Masters",
+        "offeredSalary": [
+            180000,
+            300000
+        ],
+        "location": "Abuja, Nigeria",
+        "description": "We are seeking an Academic Counselor to help students achieve their educational goals and career paths through personalized advice.",
+        "responsibilities": [
+            "Guide students in subject choices.",
+            "Assist with academic planning.",
+            "Offer emotional and study support.",
+            "Collaborate with teachers.",
+            "Maintain counseling records.",
+            "Evaluate student performance."
+        ],
+        "skills": [
+            "Counseling",
+            "Communication",
+            "Empathy",
+            "Planning",
+            "Record Keeping",
+            "Teamwork"
+        ],
+        "experience": "Fresher",
+        "datePosted": "2025-10-10T12:00:00Z",
+        "company": "BrightStar Academy"
+    },
+    {
+        "id": 13,
+        "title": "Business Analyst",
+        "type": "Seasonal",
+        "category": "Finance",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            300000,
+            450000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "FinSmart Nigeria needs a Business Analyst to identify operational gaps and provide recommendations for growth strategies.",
+        "responsibilities": [
+            "Analyze business processes.",
+            "Document requirements.",
+            "Collaborate with project teams.",
+            "Perform feasibility studies.",
+            "Generate business intelligence reports.",
+            "Recommend improvements."
+        ],
+        "skills": [
+            "Data Analysis",
+            "Communication",
+            "SQL",
+            "Documentation",
+            "Excel",
+            "Critical Thinking"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-11T08:30:00Z",
+        "company": "FinSmart Nigeria"
+    },
+    {
+        "id": 14,
+        "title": "Electrical Engineer",
+        "type": "Full Time",
+        "category": "Telecommunications",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            400000,
+            650000
+        ],
+        "location": "Port Harcourt, Nigeria",
+        "description": "SkyCom Networks seeks an Electrical Engineer to manage power and equipment installations for telecom infrastructures.",
+        "responsibilities": [
+            "Install telecom equipment.",
+            "Monitor power systems.",
+            "Maintain equipment safety standards.",
+            "Support field operations.",
+            "Create engineering reports.",
+            "Troubleshoot failures."
+        ],
+        "skills": [
+            "Electrical Design",
+            "AutoCAD",
+            "Safety",
+            "Communication",
+            "Maintenance",
+            "Problem Solving"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-10T12:00:00Z",
+        "company": "SkyCom Networks"
+    },
+    {
+        "id": 15,
+        "title": "Full Stack Developer",
+        "type": "Full Time",
+        "category": "Tech",
+        "degree": "Masters",
+        "offeredSalary": [
+            500000,
+            850000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "We are hiring a Full Stack Developer to build and maintain end-to-end web applications with modern technologies.",
+        "responsibilities": [
+            "Build RESTful APIs.",
+            "Implement UI using React.",
+            "Deploy applications to cloud platforms.",
+            "Ensure scalability and performance.",
+            "Collaborate with cross-functional teams.",
+            "Contribute to architectural decisions."
+        ],
+        "skills": [
+            "React",
+            "Node.js",
+            "Next.js",
+            "MongoDB",
+            "Tailwind",
+            "Docker"
+        ],
+        "experience": "Expert",
+        "datePosted": "2025-10-14T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 16,
+        "title": "Librarian",
+        "type": "Part Time",
+        "category": "Education",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            100000,
+            200000
+        ],
+        "location": "Enugu, Nigeria",
+        "description": "An experienced Librarian is required to organize and manage the school's library resources effectively.",
+        "responsibilities": [
+            "Catalog and maintain library resources.",
+            "Assist students in research.",
+            "Enforce library policies.",
+            "Organize reading programs.",
+            "Update digital resources.",
+            "Maintain quiet environment."
+        ],
+        "skills": [
+            "Organization",
+            "Cataloguing",
+            "Customer Service",
+            "IT Literacy",
+            "Attention to Detail",
+            "Communication"
+        ],
+        "experience": "Fresher",
+        "datePosted": "2025-10-10T12:00:00Z",
+        "company": "BrightStar Academy"
+    },
+    {
+        "id": 17,
+        "title": "Marketing Specialist",
+        "type": "Freelance",
+        "category": "Commerce",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            250000,
+            400000
+        ],
+        "location": "Abuja, Nigeria",
+        "description": "We are looking for a creative Marketing Specialist to execute digital and traditional marketing campaigns for our brand.",
+        "responsibilities": [
+            "Develop marketing content.",
+            "Plan social media campaigns.",
+            "Collaborate with designers.",
+            "Analyze marketing results.",
+            "Optimize SEO and SEM efforts.",
+            "Manage brand promotions."
+        ],
+        "skills": [
+            "SEO",
+            "Content Writing",
+            "Social Media",
+            "Analytics",
+            "Design",
+            "Strategy"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-13T09:00:00Z",
+        "company": "TradeSmart Nigeria"
+    },
+    {
+        "id": 18,
+        "title": "Loan Officer",
+        "type": "Full Time",
+        "category": "Finance",
+        "degree": "Bachelors",
+        "offeredSalary": [
+            400000,
+            550000
+        ],
+        "location": "Kano, Nigeria",
+        "description": "We are hiring a Loan Officer to manage client credit assessments and ensure repayment compliance across all branches.",
+        "responsibilities": [
+            "Review loan applications.",
+            "Assess client credibility.",
+            "Verify financial information.",
+            "Coordinate with legal team.",
+            "Maintain loan records.",
+            "Assist in recovery operations."
+        ],
+        "skills": [
+            "Accounting",
+            "Excel",
+            "Communication",
+            "Organization",
+            "Customer Service",
+            "Finance"
+        ],
+        "experience": "Intermediate",
+        "datePosted": "2025-10-12T09:00:00Z",
+        "company": "FinSmart Nigeria"
+    },
+    {
+        "id": 19,
+        "title": "Product Manager",
+        "type": "Full Time",
+        "category": "Tech",
+        "degree": "Masters",
+        "offeredSalary": [
+            700000,
+            1000000
+        ],
+        "location": "Lagos, Nigeria",
+        "description": "Join ThadDev Studio as a Product Manager to lead cross-functional teams and deliver products that meet user needs and business goals.",
+        "responsibilities": [
+            "Define product roadmap.",
+            "Conduct market research.",
+            "Collaborate with developers.",
+            "Analyze KPIs and metrics.",
+            "Lead product launches.",
+            "Gather user feedback."
+        ],
+        "skills": [
+            "Product Strategy",
+            "Leadership",
+            "Agile",
+            "Communication",
+            "Analytics",
+            "UI/UX Understanding"
+        ],
+        "experience": "Expert",
+        "datePosted": "2025-10-14T09:00:00Z",
+        "company": "ThadDev Studio"
+    },
+    {
+        "id": 20,
+        "title": "Financial Analyst",
+        "type": "Part Time",
+        "category": "Finance",
+        "degree": "Masters",
+        "offeredSalary": [
+            300000,
+            500000
+        ],
+        "location": "Abuja, Nigeria",
+        "description": "We are looking for a Financial Analyst to provide insights into market trends, assist with budgeting, and support business forecasting operations.",
+        "responsibilities": [
+            "Analyze and interpret financial data.",
+            "Assist in preparing financial statements.",
+            "Support annual budgeting and forecasts.",
+            "Develop reports and dashboards.",
+            "Identify investment opportunities.",
+            "Work closely with finance managers."
+        ],
+        "skills": [
+            "Excel",
+            "Data Analysis",
+            "Accounting",
+            "Power BI",
+            "Financial Modeling",
+            "Reporting"
+        ],
+        "experience": "Fresher",
+        "datePosted": "2025-10-05T09:00:00Z",
+        "company": "Nova Finance"
+    }
+]
